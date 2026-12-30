@@ -18,7 +18,7 @@ return new class extends Migration
             $table->unsignedBigInteger('fee')->default(0);
             $table->string('phone');
             $table->enum('status',['pending','completed','failed'])->default('pending');
-            $table->string('idempotency_ey')
+            $table->string('idempotency_key');
             $table->timestamps();
         });
     }

@@ -6,7 +6,7 @@ use App\Models\Merchant;
 use App\Models\Payment;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Validator;
-use Psy\Util\Str;
+use Illuminate\Support\Str;
 
 class PaymentController extends Controller
 {
